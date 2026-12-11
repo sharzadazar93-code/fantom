@@ -1,0 +1,9 @@
+{
+  "tag": "vercel-exit",
+  "protocol": "vless",
+  "settings": {"vnext": [{"address": "YOUR-PROJECT.vercel.app", "port": 443,
+    "users": [{"id": "YOUR-UUID", "encryption": "none"}]}]},
+  "streamSettings": {"network": "ws", "security": "tls",
+    "tlsSettings": {"serverName": "YOUR-PROJECT.vercel.app"},
+    "wsSettings": {"path": "/api/ws", "headers": {"Host": "YOUR-PROJECT.vercel.app"}}}
+}
